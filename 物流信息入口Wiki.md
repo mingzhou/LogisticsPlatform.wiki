@@ -6,6 +6,8 @@ DI可以减少代码的耦合度，模块化开发我们的程序。
 接口只暴露要提供的服务种类，具体的业务由服务实现。
 因此，代码结构形如：
 ![代码包结构](https://raw.github.com/mingzhou/LogisticsPlatform/master/Wiki/packages.png)
+接口名字统一以Ixxx开头，对应的服务放在internal下面。
+
 ### 实例
 ### 接口
 ## 服务器
